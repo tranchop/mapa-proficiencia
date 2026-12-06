@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa da Prova de Proficiência · Inglês de Jaleco</title>
+<meta name="description" content="Material gratuito para a prova de proficiência em inglês da pós em biológicas, biomédicas e saúde: como são as provas, os 6 tipos de questão, 40 palavras e um autoteste.">
+<meta property="og:title" content="Mapa da Prova de Proficiência · grátis">
+<meta property="og:description" content="Como é a sua prova, o que cai e por onde começar. Para pós em biológicas, biomédicas e saúde.">
+<meta property="og:image" content="assets/p-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bitter:ital,wght@0,400;0,600;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--pet:#0F4C5C;--pap:#F7F5F0;--jal:#FFFFFF;--tin:#14232A;--men:#5FB49C;--cor:#E36414;--neo:#EEFF00;--menl:#DCEFE8;--line:#E6E2D8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Bitter',Georgia,serif;background:var(--pap);color:var(--tin);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.slab{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;color:var(--pet);line-height:1.08}
+.lbl{font-family:'Special Elite',monospace;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.tag{display:inline-block;background:var(--men);color:var(--tin);padding:4px 10px;border-radius:2px}
+.grifo{font-weight:700;padding:0 .15em;background:linear-gradient(100deg,transparent 0 2%,var(--neo) 3% 97%,transparent 98%) no-repeat 0 70%/100% 78%}
+.en{font-weight:700;color:var(--pet)}
+
+/* topo */
+header.top{background:var(--pet);color:var(--pap)}
+header.top .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+header.top .bar img{height:44px}
+header.top .bar .lbl{color:var(--pap);opacity:.85;font-size:12px}
+.hero{display:grid;grid-template-columns:1fr;gap:28px;padding:18px 0 40px}
+.hero h1{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;color:var(--pap);font-size:40px;line-height:1.04;margin:14px 0 12px}
+.hero .sub{font-family:'Alfa Slab One';color:var(--men);font-size:19px;margin-bottom:14px}
+.hero p.lead{font-size:18px;max-width:560px}
+.hero ul{list-style:none;margin-top:18px;display:grid;gap:8px}
+.hero li{padding-left:28px;position:relative;font-size:16px}
+.hero li:before{content:"✓";position:absolute;left:0;top:0;font-family:'Alfa Slab One';color:var(--men)}
+
+/* form */
+.formcard{background:var(--jal);color:var(--tin);border-radius:6px;padding:22px 20px;box-shadow:0 10px 30px rgba(10,35,42,.25);border-top:8px solid var(--men)}
+.formcard h2{font-size:24px;margin-bottom:4px}
+.formcard .hint{font-size:14px;color:#4A5A60;margin-bottom:14px}
+label.f{display:block;font-family:'Special Elite',monospace;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--pet);margin:12px 0 5px}
+input[type=text],input[type=email],select{width:100%;font:inherit;font-size:16px;padding:12px 12px;border:1.5px solid #C9CFC9;border-radius:6px;background:#FCFBF8;color:var(--tin);appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--pet) 50%),linear-gradient(135deg,var(--pet) 50%,transparent 50%);background-position:calc(100% - 18px) 52%,calc(100% - 12px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:34px}
+input:focus,select:focus{outline:3px solid rgba(95,180,156,.45);border-color:var(--pet)}
+.row2{display:grid;grid-template-columns:1fr;gap:0 12px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45;margin:16px 0 14px;color:#33454C}
+.consent input{width:20px;height:20px;margin-top:1px;accent-color:var(--pet);flex:none}
+button.cta{width:100%;font-family:'Bitter';font-weight:700;font-size:17px;background:var(--pet);color:var(--pap);border:0;border-radius:6px;padding:15px 16px;cursor:pointer}
+button.cta:hover{background:#0B3B48}
+.small{font-size:12.5px;color:#4A5A60;margin-top:10px;text-align:center}
+.ok{display:none;text-align:center;padding:16px 4px}
+.ok h2{font-size:24px;margin-bottom:8px}
+.formcard.sent form{display:none}.formcard.sent .ok{display:block}
+
+/* seções */
+section{padding:48px 0}
+section h2.t{font-size:30px;margin:10px 0 14px}
+.intro{font-size:18px;max-width:720px}
+.parts{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+.part{background:var(--jal);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:flex;gap:14px}
+.part b.n{font-family:'Alfa Slab One';color:var(--men);font-size:26px;line-height:1;min-width:38px}
+.part h3{font-size:17px;color:var(--pet);margin-bottom:2px}
+.part p{font-size:15px;line-height:1.5}
+.peek{display:flex;gap:14px;overflow-x:auto;padding:22px 2px 8px;scroll-snap-type:x mandatory}
+.peek figure{flex:0 0 72%;scroll-snap-align:start}
+.peek img{width:100%;border-radius:4px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(20,35,42,.12);display:block}
+.peek figcaption{font-family:'Special Elite';font-size:12px;color:var(--pet);margin-top:8px}
+.change{background:var(--pet);color:var(--pap);border-radius:6px;padding:22px 20px;margin-top:8px}
+.change .slab{color:var(--pap);font-size:22px;margin-bottom:8px}
+.change p{font-size:16px}
+.change .lbl{color:var(--men)}
+.who{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;margin-top:28px}
+.cracha{background:var(--jal);border:1px solid var(--line);border-top:12px solid var(--pet);border-radius:6px;padding:16px 18px;max-width:320px}
+.cracha .slab{font-size:22px}
+.faq details{background:var(--jal);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:700;color:var(--pet);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary:after{content:"+";font-family:'Alfa Slab One'}
+.faq details[open] summary:after{content:"–"}
+.faq details p{margin-top:8px;font-size:15.5px}
+.again{text-align:center}
+.again a{display:inline-block;margin-top:14px;background:var(--pet);color:var(--pap);font-weight:700;text-decoration:none;padding:14px 26px;border-radius:6px}
+footer{border-top:1px solid #D9D4C7;padding:22px 0 30px;font-family:'Special Elite';font-size:12.5px;color:var(--pet)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+footer img{height:46px}
+
+/* computador */
+@media (min-width:900px){
+  body{font-size:18px}
+  header.top .bar{padding:20px 0}
+  .hero{grid-template-columns:1.15fr .85fr;gap:56px;padding:34px 0 64px;align-items:start}
+  .hero h1{font-size:62px}
+  .hero .sub{font-size:24px}
+  .formcard{padding:28px 28px;position:sticky;top:20px}
+  .row2{grid-template-columns:1fr 1fr}
+  section{padding:72px 0}
+  section h2.t{font-size:40px}
+  .parts{grid-template-columns:1fr 1fr}
+  .peek{overflow:visible}
+  .peek figure{flex:1}
+  .who{margin-top:0}
+  .two{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .two .who{grid-template-columns:1fr;gap:18px}
+}
+</style></head><body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="bar"><img src="assets/logo-papel.png" alt="Inglês de Jaleco"><span class="lbl">Material gratuito · 2026</span></div>
+    <div class="hero">
+      <div>
+        <span class="lbl tag">Proficiência na pós</span>
+        <h1>Mapa da Prova de Proficiência</h1>
+        <div class="sub">Biológicas, biomédicas e saúde</div>
+        <p class="lead">A prova de inglês da pós não é de conversa nem de redação: é de leitura. Antes de estudar para ela, vale saber que prova é essa. Este mapa mostra como ela é, o que cai e por onde começar.</p>
+        <ul>
+          <li>Como são as provas da USP, TEAP, UFES e UFMG, conferidas em dezembro de 2026</li>
+          <li>Os 6 tipos de questão e onde procurar cada resposta</li>
+          <li>40 palavras que travam a leitura de abstracts</li>
+          <li>Um abstract real resolvido e um autoteste de 8 minutos</li>
+          <li>Um plano de 4 semanas, com e sem dicionário</li>
+        </ul>
+      </div>
+      <div class="formcard" id="form">
+        <form id="mapa-form" action="#" method="post" novalidate>
+          <h2 class="slab">Receba o Mapa grátis</h2>
+          <p class="hint">PDF de 7 páginas, direto no seu e-mail.</p>
+          <label class="f" for="nome">Nome</label>
+          <input type="text" id="nome" name="fields[name]" autocomplete="given-name" required>
+          <label class="f" for="email">E-mail</label>
+          <input type="email" id="email" name="fields[email]" autocomplete="email" inputmode="email" required>
+          <label class="f" for="area">Sua área</label>
+          <select id="area" name="fields[area]" required>
+            <option value="" selected disabled>Escolha</option>
+            <option>Ciências biológicas</option><option>Biomedicina e biomédicas</option><option>Saúde (medicina, enfermagem, farmácia, outras)</option><option>Outra</option>
+          </select>
+          <div class="row2">
+            <div><label class="f" for="prova">Qual prova?</label>
+              <select id="prova" name="fields[prova]" required>
+                <option value="" selected disabled>Escolha</option>
+                <option>USP (FUVEST)</option><option>TEAP</option><option>Prova do meu programa</option><option>Ainda não sei</option>
+              </select></div>
+            <div><label class="f" for="quando">Quando?</label>
+              <select id="quando" name="fields[quando]" required>
+                <option value="" selected disabled>Escolha</option>
+                <option>Em até 1 mês</option><option>De 1 a 3 meses</option><option>Daqui a mais de 3 meses</option><option>Já fiz e não passei</option>
+              </select></div>
+          </div>
+          <label class="consent"><input type="checkbox" name="gdpr" required> <span>Quero receber o Mapa e e-mails do Inglês de Jaleco sobre inglês para a pós. Posso sair quando quiser.</span></label>
+          <button class="cta" type="submit">Quero o Mapa</button>
+          <p class="small">Sem spam. Seus dados ficam só com o Inglês de Jaleco (LGPD).</p>
+        </form>
+        <div class="ok" role="status">
+          <h2 class="slab">Pronto. Confira seu e-mail.</h2>
+          <p>O Mapa chega em instantes. Se não aparecer, olhe a aba Promoções ou o Spam e marque o e-mail como confiável: o gabarito do autoteste vem pelo mesmo caminho, dois dias depois.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <span class="lbl tag">O que tem dentro</span>
+    <h2 class="t slab">Um mapa em quatro etapas</h2>
+    <p class="intro">Cada página responde a uma pergunta que todo candidato faz, na ordem em que ela aparece.</p>
+    <div class="parts">
+      <div class="part"><b class="n">01</b><div><h3>Ponto de partida</h3><p>Qual é a sua prova: certificado ou prova própria, online ou presencial, com ou sem dicionário. Com tabela de quatro provas reais.</p></div></div>
+      <div class="part"><b class="n">02</b><div><h3>O terreno</h3><p>Os seis tipos de questão que se repetem nas bancas, com exemplos de abstracts da área.</p></div></div>
+      <div class="part"><b class="n">03</b><div><h3>A bagagem</h3><p>40 palavras acadêmicas que travam a leitura, falsos cognatos de bancada e termos que mudam de sentido entre pesquisa e clínica, como <span class="grifo">discharge</span>.</p></div></div>
+      <div class="part"><b class="n">04</b><div><h3>Prática e rota</h3><p>Um abstract real resolvido, um autoteste de seis questões e um plano de quatro semanas para a sua prova.</p></div></div>
+    </div>
+    <div class="peek" aria-label="Prévia das páginas">
+      <figure><img src="assets/p-1.png" alt="Capa do Mapa da Prova de Proficiência" loading="lazy"><figcaption>Capa</figcaption></figure>
+      <figure><img src="assets/p-3.png" alt="Página com os seis tipos de questão" loading="lazy"><figcaption>Os seis tipos de questão</figcaption></figure>
+      <figure><img src="assets/p-6.png" alt="Página do autoteste" loading="lazy"><figcaption>Autoteste de 8 minutos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap two">
+    <div class="change">
+      <span class="lbl">O que mudou em 2026</span>
+      <div class="slab">Várias provas não aceitam mais dicionário.</div>
+      <p>A prova da USP pela FUVEST passou a ser online, com webcam, e o TEAP proíbe qualquer consulta. Já a UFMG segue aceitando dicionário impresso, mesmo online. Saber em qual grupo a sua prova está muda o jeito de estudar, e o Mapa começa por aí.</p>
+    </div>
+    <div class="who">
+      <div>
+        <span class="lbl tag">Quem fez</span>
+        <p style="margin-top:12px">Sou o Teacher Pedro, biomédico e professor de inglês com certificações MET e British Council. No Inglês de Jaleco, ensino inglês para quem veste jaleco: da bancada ao plantão.</p>
+      </div>
+      <div class="cracha"><div class="slab">Teacher Pedro</div><div class="lbl" style="font-size:12px;margin-top:4px">Biomédico</div><div class="lbl" style="font-size:11px;color:var(--pet);margin-top:4px">Certificações MET e British Council</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" style="padding-top:0">
+  <div class="wrap" style="max-width:780px">
+    <span class="lbl tag">Dúvidas</span>
+    <h2 class="t slab">Antes de baixar</h2>
+    <details><summary>É gratuito mesmo?</summary><p>É. Você deixa o e-mail e recebe o PDF. Pode compartilhar com quem também vai fazer a prova.</p></details>
+    <details><summary>Serve para a minha prova?</summary><p>O Mapa foi pensado para provas de leitura de pós em biológicas, biomédicas e saúde, que são a maioria. Se o seu programa aceita TOEFL ou IELTS, ele ajuda na parte de leitura, mas não cobre fala e escrita.</p></details>
+    <details><summary>Que e-mails vou receber?</summary><p>O PDF, o gabarito comentado do autoteste dois dias depois e dicas para seguir o plano de estudo. Quando o Kit 1 abrir, você fica sabendo. Dá para sair com um clique.</p></details>
+    <details><summary>Preciso saber muito inglês?</summary><p>Não. A prova pede leitura, e o Mapa parte do que você já sabe da sua área.</p></details>
+    <div class="again"><a href="#form">Receber o Mapa grátis</a></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><img src="assets/logo-petroleo.png" alt="Inglês de Jaleco"><span>Inglês de Jaleco · @ingles.de.jaleco</span><span>Dados das provas conferidos em editais oficiais, dez/2026</span></div></footer>
+
+<script>
+// Protótipo: troque pela ação do formulário do MailerLite (ou cole o embed dele no lugar do <form>).
+document.getElementById('mapa-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!this.checkValidity()){this.reportValidity();return;}
+  document.getElementById('form').classList.add('sent');
+});
+</script>
+</body></html>
