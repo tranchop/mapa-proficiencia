@@ -51,6 +51,7 @@ button.cta:hover{background:#0B3B48}
 .small{font-size:12.5px;color:#4A5A60;margin-top:10px;text-align:center}
 .ok{display:none;text-align:center;padding:16px 4px}
 .ok h2{font-size:24px;margin-bottom:8px}
+.g-recaptcha{margin:14px 0 4px}.err{color:var(--tin);font-weight:700;font-size:14px;margin:6px 0}
 .formcard.sent form{display:none}.formcard.sent .ok{display:block}
 
 /* seções */
@@ -122,7 +123,7 @@ footer img{height:46px}
         </ul>
       </div>
       <div class="formcard" id="form">
-        <form id="mapa-form" action="#" method="post" novalidate>
+        <form id="mapa-form" action="https://assets.mailerlite.com/jsonp/2850362/forms/206108838830540085/subscribe" method="post" novalidate>
           <h2 class="slab">Receba o Mapa grátis</h2>
           <p class="hint">PDF de 7 páginas, direto no seu e-mail.</p>
           <label class="f" for="nome">Nome</label>
@@ -147,6 +148,10 @@ footer img{height:46px}
               </select></div>
           </div>
           <label class="consent"><input type="checkbox" name="gdpr" required> <span>Quero receber o Mapa e e-mails do Inglês de Jaleco sobre inglês para a pós. Posso sair quando quiser.</span></label>
+          <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <p class="err" id="form-err" role="alert"></p>
           <button class="cta" type="submit">Quero o Mapa</button>
           <p class="small">Sem spam. Seus dados ficam só com o Inglês de Jaleco (LGPD).</p>
         </form>
@@ -209,12 +214,24 @@ footer img{height:46px}
 
 <footer><div class="wrap"><img src="assets/logo-petroleo.png" alt="Inglês de Jaleco"><span>Inglês de Jaleco · @ingles.de.jaleco</span><span>Dados das provas conferidos em editais oficiais, dez/2026</span></div></footer>
 
+<script src="https://www.google.com/recaptcha/api.js?hl=pt-BR" async defer></script>
 <script>
-// Protótipo: troque pela ação do formulário do MailerLite (ou cole o embed dele no lugar do <form>).
 document.getElementById('mapa-form').addEventListener('submit',function(e){
   e.preventDefault();
-  if(!this.checkValidity()){this.reportValidity();return;}
-  document.getElementById('form').classList.add('sent');
+  var f=this, err=document.getElementById('form-err'), btn=f.querySelector('button.cta');
+  err.textContent='';
+  if(!f.checkValidity()){f.reportValidity();return;}
+  var cap=f.querySelector('[name="g-recaptcha-response"]');
+  if(!cap||!cap.value){err.textContent='Marque "Não sou um robô" antes de enviar.';return;}
+  var data=new FormData(f); data.delete('gdpr');
+  btn.disabled=true; btn.textContent='Enviando...';
+  fetch(f.action,{method:'POST',body:data}).then(function(r){return r.json();}).then(function(j){
+    if(j&&j.success){document.getElementById('form').classList.add('sent');}
+    else{throw new Error('falhou');}
+  }).catch(function(){
+    err.textContent='Não deu certo agora. Tente de novo em instantes.';
+    if(window.grecaptcha){grecaptcha.reset();}
+  }).finally(function(){btn.disabled=false;btn.textContent='Quero o Mapa';});
 });
 </script>
 </body></html>
